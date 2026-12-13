@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday, Kuchupuchu ❤️</title>
+<style>
+:root{--pink:#ffb6c9;--deep:#9e123f;--red:#e83e68;--cream:#fff5f7}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:Georgia,serif;color:#68132f;background:radial-gradient(circle at top,#ffe5ed,#ffb6c9 55%,#f47b9d);overflow-x:hidden}
+main{width:min(92%,720px);margin:35px auto;padding:28px 22px 42px;text-align:center;background:rgba(255,250,251,.88);border:1px solid #fff;border-radius:28px;box-shadow:0 18px 55px #9e123f30;position:relative;z-index:2}
+.kicker{letter-spacing:3px;text-transform:uppercase;font:12px Arial,sans-serif;color:#bd4267}
+h1{font-size:clamp(36px,8vw,62px);line-height:1.05;color:#c51f55;margin:14px 0}
+.subtitle{font:16px Arial,sans-serif;color:#91405b}
+.heart{font-size:40px;animation:pulse 1.3s infinite;display:inline-block}
+@keyframes pulse{50%{transform:scale(1.18)}}
+button{border:0;border-radius:999px;background:linear-gradient(135deg,#ef4777,#b9184e);color:white;padding:14px 23px;font-size:15px;cursor:pointer;margin:10px 5px;box-shadow:0 8px 18px #b9184e30}
+button:hover{transform:translateY(-2px)}
+.card{margin:22px auto;padding:22px 18px;border-radius:20px;background:#fff0f4;border:1px solid #ffd1df;max-width:560px}
+h2{color:#c51f55}
+p{line-height:1.7}
+.hidden{display:none}
+.reasons{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:15px}
+.reason{padding:14px 10px;border-radius:15px;background:white;font:14px Arial,sans-serif;color:#913652}
+.cake{font-size:76px;margin:8px}
+.small{font:12px Arial,sans-serif;color:#a35b72}
+.float{position:fixed;bottom:-35px;z-index:1;animation:rise linear forwards;pointer-events:none}
+@keyframes rise{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+footer{font:12px Arial,sans-serif;color:#a45b72;margin-top:28px}
+@media(max-width:480px){main{padding:25px 15px}.reasons{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+  <div class="kicker">A little birthday surprise made just for you</div>
+  <div class="heart">♥</div>
+  <h1>Happy Birthday,<br>My Kuchupuchu!</h1>
+  <p class="subtitle">To my favourite person, Kabir 🌷</p>
+  <div class="card">
+    <div class="cake">🎂</div>
+    <h2>Today is all about you!</h2>
+    <p>I hope your day is filled with smiles, sweet moments, little surprises and all the happiness you deserve.</p>
+    <button onclick="showLetter()">Open your little letter 💌</button>
+    <div id="letter" class="hidden">
+      <p>Dear Kabir,</p>
+      <p>Happy birthday, Kuchupuchu! ❤️ I may not have a big present to give you, but I made this little corner of the internet just for you. Thank you for being someone who makes ordinary days feel a little more special.</p>
+      <p>I hope this new year of your life brings you peace, laughter, success and countless reasons to smile. Keep being your lovely self. You deserve good things, today and always.</p>
+      <p><strong>Lots of love, always. 💗</strong></p>
+    </div>
+  </div>
+  <div class="card">
+    <h2>Little reminders for you 💞</h2>
+    <div class="reasons">
+      <div class="reason">You make me smile 😊</div>
+      <div class="reason">You are one of a kind ✨</div>
+      <div class="reason">Your happiness matters 💗</div>
+      <div class="reason">You deserve the best 🌷</div>
+    </div>
+  </div>
+  <button onclick="surprise()">One more surprise 🎁</button>
+  <div id="surprise" class="card hidden">
+    <div style="font-size:42px">💝🌹💝</div>
+    <h2>Make a wish, Kabir!</h2>
+    <p>Sending you the biggest birthday wishes and a million tiny hearts. Happy birthday, my Kuchupuchu! ❤️</p>
+  </div>
+  <footer>Made with love, just for Kabir • 13 December 2026</footer>
+</main>
+<script>
+function showLetter(){document.getElementById('letter').style.display='block';}
+function surprise(){document.getElementById('surprise').style.display='block';}
+function heart(){const e=document.createElement('div');e.className='float';e.textContent=['♥','♡','💗','🌸'][Math.floor(Math.random()*4)];e.style.left=Math.random()*100+'vw';e.style.fontSize=(16+Math.random()*22)+'px';e.style.color=['#e83e68','#c51f55','#f17da0'][Math.floor(Math.random()*3)];e.style.animationDuration=(5+Math.random()*5)+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),10500);}
+setInterval(heart,650);
+</script>
+</body>
+</html>
